@@ -6,6 +6,14 @@ Naveena Madepally (Class Id:8)
 
 Sushma Manne (Class Id:10)
 
+Source code link:
+
+https://github.com/srividyavn/Web-Programming/tree/master/LAB/LAB1
+
+YouTube link:
+
+https://youtu.be/_cZ_MLDOFZ4
+
 **Introduction**
 
 This report is about the Web programming which includes the usage of HTML/CSS, bootstrap, JavaScript, Angular and
